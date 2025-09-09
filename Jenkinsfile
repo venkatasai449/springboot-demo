@@ -1,10 +1,10 @@
 pipeline {
   agent any
   environment {
-    AWS_REGION = 'ap-south-1'                  // change if needed
-    ECR_REGISTRY = "${AWS_ACCOUNT_ID}.dkr.ecr.${AWS_REGION}.amazonaws.com"
+    AWS_REGION = 'us-east-1'                  // change if needed
+    ECR_REGISTRY = "951296734753.dkr.ecr.us-east-1.amazonaws.com"
     ECR_REPO = "springboot-demo"
-    EKS_CLUSTER = "my-eks-cluster"
+    EKS_CLUSTER = "vs"
     IMAGE_TAG = "${env.BUILD_NUMBER}"
   }
   stages {
@@ -62,5 +62,4 @@ pipeline {
       echo "Finished pipeline"
     }
   }
-}
-
+}   
